@@ -24,7 +24,7 @@ Hey, I’m Adarsh, an Electrical and Computer Engineering student at [SCU](https
 
 🌱 I’m currently working with HTML, CSS, JS, [Python](https://python.org), C, and [Astro](https://astro.build)!  
 💞️ I’m looking to collaborate on ...  
-📫 How to reach me: Email: [adarshrumar@aol.com](mailto:adarshrumar@aol.com)
+📫 How to reach me: Email: [adarshrkumar@aol.com](mailto:adarshrkumar@aol.com)
 
 <!-- [![Adarsh Kumar's Website](https://image.thum.io/get/maxAge/12/width/500/https://adarshrkumar.dev/portfolio)](https://adarshrkumar.dev/portfolio) -->
   
