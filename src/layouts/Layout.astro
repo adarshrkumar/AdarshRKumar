@@ -9,14 +9,7 @@ import MaintenanceBanner from '../components/MaintenanceBanner.astro'
 import SettingsScript from '../scripts/settings.astro'
 import '../styles/globals.scss'
 
-interface SiteConfig {
-    name: string;
-    logo: string;
-    favicon: string;
-    placeholder: string;
-}
-
-interface LayoutProps {
+interface Props {
     title?: string;
     pTitle?: string;
     classItems?: string;
@@ -25,14 +18,14 @@ interface LayoutProps {
     author?: string;
 }
 
-const siteConfig: SiteConfig = {
+const siteConfig = {
     name: 'Adarsh R. Kumar',
     logo: '/assets/logo.jpg',
     favicon: '/assets/favicon.png',
     placeholder: '/assets/placeholder.svg'
 }
 
-const { title, pTitle, classItems, inlineStyles, pageType, author }: LayoutProps = Astro.props
+const { title, pTitle, classItems, inlineStyles, pageType, author }: Props = Astro.props
 
 let finalTitle = title
 if (title) {
