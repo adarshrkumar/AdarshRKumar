@@ -1,0 +1,11 @@
+.maintenance-banner {
+    padding: 0.75rem 1rem;
+    color: var(--color);
+    background: var(--bg);
+    border-bottom: 2px solid var(--border-color);
+    text-align: center;
+
+    &__title {
+        margin-right: 0.5rem;
+    }
+}

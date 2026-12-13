@@ -5,6 +5,7 @@ import age from '../lib/get-age'
 import aboutContent from '../lib/get-raw-about-content'
 
 import Header from '../components/Header.astro'
+import MaintenanceBanner from '../components/MaintenanceBanner.astro'
 import SettingsScript from '../scripts/settings.astro'
 import '../styles/globals.scss'
 
@@ -79,6 +80,7 @@ const keywords = keywordsArray.join(', ')
     </head>
     <body>
         <a href="#content" class="skip-link">Skip to main content</a>
+        <MaintenanceBanner />
         <Header logo={siteConfig.logo} />
         <div class="wrapper">
             <main class="content" id="content">
