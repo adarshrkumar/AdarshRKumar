@@ -25,7 +25,8 @@ export default [
                 URL: 'readonly',
                 File: 'readonly',
                 FormDataEntryValue: 'readonly',
-                btoa: 'readonly'
+                btoa: 'readonly',
+                DOMParser: 'readonly'
             }
         },
         plugins: {
