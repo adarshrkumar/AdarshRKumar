@@ -59,8 +59,8 @@
       "Bash(npm uninstall:*)"
     ],
     "deny": [
-      "Bash(git add *)",
-      "Bash(git commit *)",
+      "//Bash(git add *)",
+      "//Bash(git commit *)",
       "Bash(* git add *)",
       "Bash(* git commit *)",
       "Bash(npm run check 2>&1 | *)",
