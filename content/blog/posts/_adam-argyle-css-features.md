@@ -1,10 +1,10 @@
 ---
-title: "Adam Argyle's New CSS Features (CascadiaJS 2025)"
+title: "Adam Argyle's New CSS Features (Tik)Talk (CascadiaJS 2025)"
 author: adarshrkumar
 date: 12/26/26
 categories: ["general"]
 ---
-Intro: notes from Adam Argyle's talk on new CSS features at CascadiaJS 2025, and why it stuck with me.
+Intro: notes from Adam Argyle's "(Tik)Talk" on new CSS features at CascadiaJS 2025, which Argyle describes as TikTok-style short little bites, and why it stuck with me.
 
 ## View Transitions
 
